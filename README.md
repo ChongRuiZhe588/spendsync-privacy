@@ -1,0 +1,1 @@
+# spendsync-privacy
